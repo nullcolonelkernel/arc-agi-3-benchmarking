@@ -159,6 +159,7 @@
   agent:
     MAX_ACTIONS_BASELINE_MULTIPLIER: 5.0
     MAX_CONTEXT_LENGTH: 175_000
+    MAX_RUNTIME_SECONDS: 14400
   runtime:
     sdk: "anthropic-python"
     api: "messages"
@@ -358,6 +359,7 @@
   agent:
     MAX_ACTIONS_BASELINE_MULTIPLIER: 5.0
     MAX_CONTEXT_LENGTH: 175_000
+    MAX_RUNTIME_SECONDS: 14400
   runtime:
     sdk: "openai-python"
     api: "chat_completions"
