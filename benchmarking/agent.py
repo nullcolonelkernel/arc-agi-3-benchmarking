@@ -169,6 +169,12 @@ class BenchmarkingAgent(Agent):
             "MAX_ANIMATION_FRAMES", self.MAX_ANIMATION_FRAMES
         )
         self.MAX_RETRIES = agent_cfg.get("MAX_RETRIES", self.MAX_RETRIES)
+        self.TRANSIENT_MAX_ATTEMPTS = agent_cfg.get(
+            "TRANSIENT_MAX_ATTEMPTS", self.TRANSIENT_MAX_ATTEMPTS
+        )
+        self.RETRY_MAX_SECONDS = agent_cfg.get(
+            "RETRY_MAX_SECONDS", self.RETRY_MAX_SECONDS
+        )
         self.analysis_mode = agent_cfg.get("analysis_mode", self.analysis_mode)
 
         # Per-level action budgets from baseline_actions * multiplier.
